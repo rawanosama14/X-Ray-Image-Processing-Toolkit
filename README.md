@@ -56,7 +56,7 @@ Installation & Execution
 Clone the repository:
 
 Bash
-git clone [https://github.com/YOUR_USERNAME/X-Ray-Image-Processing-Toolkit.git](https://github.com/YOUR_USERNAME/X-Ray-Image-Processing-Toolkit.git)
+git clone https://github.com/rawanosama14/X-Ray-Image-Processing-Toolkit.git
 cd X-Ray-Image-Processing-Toolkit
 Install dependencies:
 
